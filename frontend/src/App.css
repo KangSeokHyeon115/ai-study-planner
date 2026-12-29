@@ -144,3 +144,26 @@ button {
   background: #eef3f4;
   color: #16282c;
 }
+
+/* D-7 이하 시험은 점멸 */
+.urgent {
+  animation: blink 1.2s ease-in-out infinite;
+}
+
+.badge.urgent {
+  background: #b3261e;
+  color: #fff;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+/* 운영체제에서 '움직임 줄이기'를 켠 사용자에게는 점멸하지 않음 */
+@media (prefers-reduced-motion: reduce) {
+  .urgent {
+    animation: none;
+  }
+}

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { calcDday, formatDday } from '../utils/dday';
+import { calcDday, formatDday, isUrgent } from '../utils/dday';
 
 type Exam = { id: number; name: string; date: string };
 
@@ -69,7 +69,7 @@ export default function DdayCounter() {
         {next ? (
           <>
             <p className="hero-name">{next.name}</p>
-            <strong className="hero-dday">{formatDday(next.diff)}</strong>
+            <strong className={isUrgent(next.diff) ? 'hero-dday urgent' : 'hero-dday'}>{formatDday(next.diff)}</strong>
             <p>{describe(next.diff)}</p>
           </>
         ) : (
@@ -83,7 +83,7 @@ export default function DdayCounter() {
       <ul className="exam-list">
         {items.map((exam) => (
           <li key={exam.id}>
-            <span className="badge">{formatDday(exam.diff)}</span>
+            <span className={isUrgent(exam.diff) ? 'badge urgent' : 'badge'}>{formatDday(exam.diff)}</span>
             <div className="exam-info">
               <b>{exam.name}</b>
               <small>{exam.date}</small>
