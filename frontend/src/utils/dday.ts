@@ -13,3 +13,8 @@ export function formatDday(diff: number): string {
   if (diff === 0) return 'D-Day 🔥';
   return diff > 0 ? `D-${diff}` : `D+${-diff}`;
 }
+
+/** D-7부터 D-Day까지는 임박한 시험 */
+export function isUrgent(diff: number): boolean {
+  return diff >= 0 && diff <= 7;
+}
