@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #eef3f4;
+  color: #16282c;
+  font-family: 'Pretendard', 'Noto Sans KR', 'Noto Sans CJK KR', 'Malgun Gothic', sans-serif;
+}
+
+.app {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 26px;
+}
+
+.message {
+  margin: 0 0 20px;
+  color: #51666b;
+}
+
+.card {
+  overflow: hidden;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgb(22 40 44 / 12%);
+}
+
+.hero {
+  padding: 28px 20px;
+  background: #0f5c66;
+  color: #fff;
+  text-align: center;
+}
+
+.hero p {
+  margin: 0;
+}
+
+.hero-name {
+  font-weight: 700;
+}
+
+.hero-dday {
+  display: block;
+  margin: 6px 0;
+  font-size: 56px;
+  line-height: 1.2;
+}
+
+.exam-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.exam-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid #dfe8ea;
+}
+
+.badge {
+  min-width: 84px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #d9eef0;
+  color: #0b4750;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.exam-info {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.exam-info small {
+  display: block;
+  color: #51666b;
+}
+
+form {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  color: #51666b;
+}
+
+input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #b9c9cc;
+  border-radius: 8px;
+  color: #16282c;
+  font: inherit;
+  font-size: 16px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  background: transparent;
+  color: #51666b;
+}
+
+.icon:hover {
+  background: #eef3f4;
+}
+
+.submit {
+  padding: 12px;
+  background: #0f5c66;
+  color: #fff;
+  font-weight: 700;
+}
+
+.cancel {
+  padding: 10px;
+  background: #eef3f4;
+  color: #16282c;
+}
